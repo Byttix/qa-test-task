@@ -1,0 +1,13 @@
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+playwright-report/
+test-results/
+
+.idea/
+.vscode/
+
+.DS_Store
+Thumbs.db
